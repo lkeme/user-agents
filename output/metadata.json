@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T13:19:48.537550+00:00",
+  "generated_at": "2026-12-03T02:54:28.077411+00:00",
   "sources": {
     "chrome": {
       "mac": {
@@ -26,7 +26,7 @@
     },
     "firefox": {
       "source": "https://product-details.mozilla.org/1.0/firefox_versions.json",
-      "release_version": "161.0",
+      "release_version": "161.0.1",
       "release_major": 161,
       "esr_version": "153.8.0esr",
       "esr_major": 153
@@ -37,9 +37,9 @@
     },
     "edge": {
       "source": "https://edgeupdates.microsoft.com/api/products",
-      "version": "158.0.4370.33",
+      "version": "158.0.4370.45",
       "major": 158,
-      "published_time": "2026-11-21T10:03:00",
+      "published_time": "2026-11-27T10:03:00",
       "architecture": "x64"
     }
   }
